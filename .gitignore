@@ -1,0 +1,8 @@
+node_modules/
+*.log
+.preview/
+site/
+dist/
+reference/
+screenshots/
+assets/characters/
